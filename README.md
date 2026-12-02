@@ -1,5 +1,8 @@
 # @spica/mcp
 
+> [!IMPORTANT]
+> **`@spica/mcp` has moved into the Spica monorepo.** Development continues at [`spica-engine/spica`](https://github.com/spica-engine/spica/tree/master/apps/mcp) under `apps/mcp`. Please open issues and pull requests there. This repository is archived.
+
 MCP (Model Context Protocol) server that enables AI agents to interact with Spica servers — manage databases, serverless functions, storage, authentication, auditing and debugging.
 
 ## Prerequisites
